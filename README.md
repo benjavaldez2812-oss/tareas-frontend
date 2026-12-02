@@ -3,7 +3,7 @@
 Aplicación web para gestionar tareas y categorías. Consume la API de Tareas y permite registro con verificación por correo, inicio de sesión y administración completa de ambas entidades.
 
 - **Aplicación desplegada:** https://tareas-frontend-ebon.vercel.app
-- **API desplegada:** https://tareas-backend-lc64.onrender.com/api
+- **API desplegada:** https://tareas-backend-lc64.onrender.com/api/health
 - **Repositorio del backend:** https://github.com/benjavaldez2812-oss/tareas-backend
 
 ## Tecnologías
